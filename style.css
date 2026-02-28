@@ -1,0 +1,42 @@
+body {
+    font-family: sans-serif;
+    background-color: black;
+}
+
+h1 {
+    color: chocolate;
+    text-align: center;
+   
+}
+
+img {
+    width: 400px;
+    height: 300px;
+    opacity: 0.6; 
+    border: 5px solid yellow;
+    border-radius: 10%;
+}
+img:hover{
+    opacity: 1;
+    width: 370px;
+    height: 320px;
+    padding: 10px;
+    transform: 0.5s ease-out;
+}
+.nb{
+right: 800px
+
+
+}
+
+
+h3 {
+    color: yellow
+}
+h2{
+color: wheat
+
+}
+main{
+margin: 70px;
+}
